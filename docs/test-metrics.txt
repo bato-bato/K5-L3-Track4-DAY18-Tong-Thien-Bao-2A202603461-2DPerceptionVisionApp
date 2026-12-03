@@ -1,0 +1,26 @@
+Test sessions: 4
+Test images: 72
+Model: hog
+Checkpoint epoch: 60
+Frozen threshold: 0.80
+Weights SHA-256: b5a68910245a8de89fa042d59b68c771438ec3020fd9f865b2e3de20f11f934d
+Manifest SHA-256: f338298db27d3d8a87266d148a1f18035b31943b55efdbaab85676e90970eb99
+Accuracy (top-1): 0.944444
+Accepted precision: 0.983051
+Coverage: 0.819444
+Accepted images: 59
+Correct accepted images: 58
+Review images: 13
+Top-1 errors: 4
+Accepted errors: 1
+
+Confusion matrix (true rows, predicted columns): circle, square, triangle
+circle: 22, 1, 1
+square: 0, 22, 2
+triangle: 0, 0, 24
+
+Per-session metrics:
+clay-mat: n=18, {'threshold': 0.8, 'accuracy': 0.8888888888888888, 'accepted': 12, 'correct_accepted': 12, 'accepted_precision': 1.0, 'coverage': 0.6666666666666666}
+linen-mat: n=18, {'threshold': 0.8, 'accuracy': 1.0, 'accepted': 16, 'correct_accepted': 16, 'accepted_precision': 1.0, 'coverage': 0.8888888888888888}
+navy-sheet: n=18, {'threshold': 0.8, 'accuracy': 1.0, 'accepted': 16, 'correct_accepted': 16, 'accepted_precision': 1.0, 'coverage': 0.8888888888888888}
+sage-grid: n=18, {'threshold': 0.8, 'accuracy': 0.8888888888888888, 'accepted': 15, 'correct_accepted': 14, 'accepted_precision': 0.9333333333333333, 'coverage': 0.8333333333333334}

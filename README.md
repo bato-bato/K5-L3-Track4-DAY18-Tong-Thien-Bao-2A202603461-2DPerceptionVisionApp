@@ -1,5 +1,7 @@
 # Lab N18 · App thị giác của riêng bạn
 
+**Bài làm ShapeSort** kiểm kê thẻ hình học từ một lô ảnh và đánh dấu ảnh cần rà. [Báo cáo và cách chạy](REPORT.md) · [Demo](docs/demo/02-can-ra.png)
+
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 
 Tự chuẩn bị một bộ dữ liệu, train hoặc fine-tune mô hình trên bộ đó, rồi làm app dùng mô hình để đếm, cảnh báo hoặc hỗ trợ một quyết định. Xem [checkpoint](CHECKPOINTS.md), [quy định](RULES.md), [cách nộp](SUBMISSION.md) và [rubric](RUBRIC.md).
